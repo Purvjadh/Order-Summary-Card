@@ -29,7 +29,7 @@ Users should be able to:
 ### Screenshot
 
 ![Order Summary Card Solution](./design/Screenshot_One.png)
-![Order Summary Card Solution](./design/Screenshot_Two.png)
+![Order Summary Card Solution](./design/Screenshot_two.png)
 
 ### Links
 
