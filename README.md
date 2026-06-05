@@ -28,12 +28,13 @@ Users should be able to:
 
 ### Screenshot
 
-![Order Summary Card Solution](./screenshot.jpg)
+![Order Summary Card Solution](./design/Screenshot_One.png)
+![Order Summary Card Solution](./design/Screenshot_Two.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://order-summary-card-bypurva.netlify.app/)
+- Solution URL: [solution URL here](https://github.com/Purvjadh/Order-Summary-Card/blob/main/style.css)
+- Live Site URL: [live site URL here](https://order-summary-card-bypurva.netlify.app/)
 
 ---
 
