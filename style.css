@@ -144,6 +144,20 @@ main{
     align-items: center;
     min-height: 100vh;
    }
+
+   article{
+    max-width: 23em;
+   }
+
+   .card__div{
+    padding: 1.7em 1.6em;
+    display: flex;
+    flex-direction: column;
+    gap:1.5em;
+    align-items: center;
+   
+}
+
 }
 
 .flex__change:active{

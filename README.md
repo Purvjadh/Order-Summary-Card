@@ -34,7 +34,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [solution URL here](https://github.com/Purvjadh/Order-Summary-Card/blob/main/style.css)
-- Live Site URL: [live site URL here](https://order-summary-card-bypurva.netlify.app/)
+- Live Site URL: [live site URL here](https://order-summary-card-by-purva.netlify.app/)
 
 ---
 
